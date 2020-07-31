@@ -1,1 +1,0 @@
-![](https://ramkedem.com/wp-content/uploads/2016/11/RamKedemHeader.jpg)
